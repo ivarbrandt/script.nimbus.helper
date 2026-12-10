@@ -73,3 +73,5 @@ class Service(xbmc.Monitor):
 if __name__ == "__main__":
     service = Service()
     service.run()
+    service.image_monitor.stop()
+    service.image_monitor.join(1)
